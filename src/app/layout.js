@@ -3,7 +3,7 @@ import Providers from '@/components/Providers';
 import LayoutShell from '@/components/LayoutShell';
 
 function getSafeBaseUrl() {
-  const raw = process.env.NEXTAUTH_URL || (process.env.VERCEL_URL ? 'https://' + (process.env.VERCEL_URL || 'revera-web.vercel.app') : 'https://revera-web.vercel.app');
+  const raw = process.env.NEXTAUTH_URL || (process.env.VERCEL_URL ? 'https://' + (process.env.VERCEL_URL || 'reverabot.xyz') : 'https://reverabot.xyz');
   try {
     let clean = String(raw).trim();
     if (clean.startsWith('https//')) clean = 'https://' + clean.slice(7);
@@ -11,7 +11,7 @@ function getSafeBaseUrl() {
     else if (!clean.startsWith('http://') && !clean.startsWith('https://')) clean = 'https://' + clean;
     return new URL(clean);
   } catch {
-    return new URL('https://revera-web.vercel.app');
+    return new URL('https://reverabot.xyz');
   }
 }
 
