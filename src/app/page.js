@@ -90,7 +90,7 @@ export default function DuxStyleHomePage() {
   const [wheelReward, setWheelReward] = useState(null);
 
   const clientId = process.env.NEXT_PUBLIC_CLIENT_ID || '123456789';
-  const inviteUrl = `https://discord.com/oauth2/authorize?client_id=${clientId}&permissions=8&scope=bot%20applications.commands`;
+  const inviteUrl = `https://discord.com/oauth2/authorize?client_id=${clientId}&permissions=37047360&scope=bot%20applications.commands`;
 
   const dspPresets = [
     { name: '8D Audio', tag: 'Surround', eq: [60, 85, 95, 70, 90, 80, 65] },
