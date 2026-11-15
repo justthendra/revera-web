@@ -1,7 +1,7 @@
 function getSafeBaseUrl() {
   const raw =
     process.env.NEXTAUTH_URL ||
-    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'https://revera-web.vercel.app');
+    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'https://reverabot.xyz');
   let clean = String(raw).trim();
   if (clean.startsWith('https//')) clean = 'https://' + clean.slice(7);
   else if (clean.startsWith('http//')) clean = 'http://' + clean.slice(6);
